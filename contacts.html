@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Контактна інформація Павла Аліліуєнка">
+    <meta name="description" content="Контактна інформація Павла Аліліуєнка та форма зворотного зв'язку">
     <meta name="author" content="Павло Аліліуєнко">
     <title>Контакти — Портфоліо Павла Аліліуєнка</title>
 </head>
@@ -25,7 +25,10 @@
 
         <section>
             <h1>Контакти</h1>
-            <p>Якщо у вас є питання або пропозиції — напишіть мені!</p>
+            <p>
+                Якщо у вас є питання, пропозиції щодо співпраці або ви просто хочете познайомитися —
+                <strong>напишіть мені!</strong> Я відповідаю протягом 24 годин.
+            </p>
         </section>
 
         <section>
@@ -37,14 +40,97 @@
                 <dd><a href="tel:+380000000000">+38 (000) 000-00-00</a></dd>
                 <dt>GitHub</dt>
                 <dd><a href="https://github.com/pashamisery" target="_blank">github.com/pashamisery</a></dd>
+                <dt>LinkedIn</dt>
+                <dd><a href="https://linkedin.com/in/pashamisery" target="_blank">linkedin.com/in/pashamisery</a></dd>
+                <dt>TikTok / Twitch</dt>
+                <dd>@pashamisery</dd>
                 <dt>Місто</dt>
                 <dd>Харків, Україна</dd>
             </dl>
         </section>
 
+        <section>
+            <h2>Форма зворотного зв'язку</h2>
+            <p>Заповніть форму нижче, і я зв'яжуся з вами якнайшвидше.</p>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Контактна інформація</legend>
+
+                    <label for="name">Ім'я:</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Введіть ваше ім'я"
+                        required>
+
+                    <br>
+
+                    <label for="email">Email:</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="email@example.com"
+                        required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Повідомлення</legend>
+
+                    <label for="subject">Тема:</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- Оберіть тему --</option>
+                        <option value="general">Загальне питання</option>
+                        <option value="cooperation">Співпраця</option>
+                        <option value="feedback">Відгук</option>
+                        <option value="job">Пропозиція роботи</option>
+                    </select>
+
+                    <br>
+
+                    <p>Тип звернення:</p>
+                    <label>
+                        <input type="radio" name="type" value="question" required> Питання
+                    </label>
+                    <label>
+                        <input type="radio" name="type" value="suggestion"> Пропозиція
+                    </label>
+                    <label>
+                        <input type="radio" name="type" value="complaint"> Скарга
+                    </label>
+
+                    <br>
+
+                    <label for="message">Повідомлення:</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Ваше повідомлення..."
+                        required></textarea>
+                </fieldset>
+
+                <label>
+                    <input type="checkbox" name="consent" required>
+                    Я погоджуюсь на обробку персональних даних
+                </label>
+
+                <br>
+
+                <button type="submit">Надіслати</button>
+
+            </form>
+        </section>
+
         <aside>
             <h2>Найкращий спосіб зв'язку</h2>
-            <p>Найшвидше я відповідаю на <strong>email</strong>.</p>
+            <p>
+                Найшвидше я відповідаю на <strong>email</strong>.
+                Для термінових питань — телефонуйте або пишіть у месенджер.
+            </p>
         </aside>
 
     </main>
